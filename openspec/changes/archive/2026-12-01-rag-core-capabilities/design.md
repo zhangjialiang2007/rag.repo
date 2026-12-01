@@ -34,7 +34,7 @@ txt/md 直接读取；pdf 使用 `pypdf` 按页抽取；Word 使用 `python-docx
 
 **3. Embedding 采用统一模型注册表 + 适配器接口**
 
-- 内置本地模型：`BAAI/bge-small-zh-v1.5`（中文，384 维）与 `sentence-transformers/all-MiniLM-L6-v2`（英文，384 维），通过 `sentence-transformers` 运行，首次使用时下载。
+- 内置本地模型：`BAAI/bge-small-zh-v1.5`（中文，512 维）与 `sentence-transformers/all-MiniLM-L6-v2`（英文，384 维），通过 `sentence-transformers` 运行，首次使用时下载。若无法访问 huggingface.co，可通过 `HF_ENDPOINT` 指定镜像。
 - 远程免费服务：`gemini-embedding-001`（Google AI Studio，官方文档：https://ai.google.dev/gemini-api/docs/models/gemini-embedding-001 ）与 Hugging Face Inference Providers（官方文档：https://huggingface.co/docs/api-inference ），均需用户自备 API Key，免费额度以官方公告为准。
 - 统一输出结构：模型标识、维度、向量数组、任务类型与耗时。
 理由：用户可低成本开始（本地），也可对比高质量模型（远程）。远程服务免费政策可能变化，因此仅作为可替换适配器，不作为默认依赖。

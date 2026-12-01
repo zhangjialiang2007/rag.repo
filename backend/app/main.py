@@ -2,7 +2,13 @@
 
 from fastapi import FastAPI
 
+from app.api import chunk, embed, retrieve, store
+
 app = FastAPI(title="RAG API")
+app.include_router(chunk.router)
+app.include_router(embed.router)
+app.include_router(store.router)
+app.include_router(retrieve.router)
 
 
 @app.get("/health")

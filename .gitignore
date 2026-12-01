@@ -14,3 +14,6 @@ venv/
 .env
 .env.*
 .DS_Store
+
+# RAG 本地数据
+backend/.data/

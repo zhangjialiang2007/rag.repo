@@ -1,0 +1,67 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  color: #1f2937;
+  background: #f5f7fb;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+.app-shell { max-width: 1100px; margin: 0 auto; padding: 24px; }
+
+.app-header h1 { margin: 0; font-size: 26px; color: #111827; }
+.app-header p { margin: 6px 0 18px; color: #6b7280; }
+
+.app-nav { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
+.app-nav a {
+  padding: 8px 16px; border-radius: 8px; text-decoration: none;
+  color: #374151; background: #ffffff; border: 1px solid #e5e7eb;
+}
+.app-nav a.active { background: #2563eb; border-color: #2563eb; color: #ffffff; }
+
+.app-main { display: flex; flex-direction: column; gap: 16px; }
+
+.card {
+  background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px;
+  padding: 20px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.card h2 { margin: 0 0 14px; font-size: 18px; }
+.card h3 { margin: 18px 0 10px; font-size: 15px; }
+
+.row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 140px; }
+.field label { font-size: 13px; color: #6b7280; }
+.field input, .field select, .field textarea {
+  padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px;
+  font-size: 14px; background: #ffffff;
+}
+.field textarea { min-height: 76px; resize: vertical; }
+
+button {
+  padding: 9px 16px; border: none; border-radius: 6px; cursor: pointer;
+  background: #2563eb; color: #ffffff; font-size: 14px;
+}
+button:disabled { background: #9ca3af; cursor: not-allowed; }
+button.secondary { background: #e5e7eb; color: #374151; }
+button.danger { background: #dc2626; }
+
+.error {
+  padding: 10px 12px; border-radius: 8px; color: #991b1b;
+  background: #fee2e2; border: 1px solid #fecaca; font-size: 14px;
+}
+.hint { color: #6b7280; font-size: 13px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { padding: 8px 10px; border-bottom: 1px solid #e5e7eb; text-align: left; vertical-align: top; }
+th { color: #6b7280; font-weight: 600; }
+td pre { margin: 0; white-space: pre-wrap; word-break: break-all; font-size: 12px; }
+
+.vector-box {
+  max-height: 220px; overflow: auto; background: #f9fafb; border-radius: 6px;
+  padding: 10px; word-break: break-all; font-family: ui-monospace, monospace; font-size: 12px;
+}
+.badge {
+  display: inline-block; padding: 2px 8px; border-radius: 999px;
+  background: #eff6ff; color: #1d4ed8; font-size: 12px; margin-right: 6px;
+}
