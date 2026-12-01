@@ -1,0 +1,16 @@
+# Node
+node_modules/
+dist/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 环境与编辑器
+.env
+.env.*
+.DS_Store
